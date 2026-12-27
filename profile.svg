@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-labelledby="title">
+  <title id="title">Vadim Titov · Business Automation &amp; AI</title>
+  <defs>
+    <radialGradient id="glow" cx="84%" cy="42%" r="65%">
+      <stop stop-color="#0e352b"/><stop offset=".72" stop-color="#101213"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.3" fill="#89dfc3" opacity=".24"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="248" rx="18" fill="url(#glow)"/>
+  <rect x="770" y="16" width="412" height="216" fill="url(#dots)"/>
+  <text x="48" y="64" font-family="Consolas,monospace" font-size="33" fill="#b1bbb9"><tspan fill="#40deb0">~/</tspan> titov-ai.ru</text>
+  <rect x="330" y="39" width="14" height="30" fill="#40deb0"/>
+  <g font-family="Arial,sans-serif">
+    <text x="45" y="138" fill="#f5f6f6" font-size="58" font-weight="700" letter-spacing="-2">Vadim Titov</text>
+    <text x="48" y="198" fill="#d6e0de" font-size="41">Business Automation &amp; AI</text>
+  </g>
+  <g stroke="#40deb0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M788 64H850Q874 64 874 88V100Q874 124 898 124H948M788 184H850Q874 184 874 160V148Q874 124 898 124M788 124H948M1012 124H1092"/>
+    <g fill="#10231e"><circle cx="782" cy="64" r="9"/><circle cx="782" cy="124" r="9"/><circle cx="782" cy="184" r="9"/></g>
+    <rect x="948" y="92" width="64" height="64" rx="14" fill="#10231e"/>
+    <path d="M974 113L963 124L974 135M986 113L997 124L986 135"/>
+    <circle cx="1116" cy="124" r="25" fill="#40deb0"/>
+    <path d="M1105 124L1113 132L1128 115" stroke="#0e2520" stroke-width="5"/>
+  </g>
+</svg>

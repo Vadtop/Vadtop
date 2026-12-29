@@ -32,7 +32,7 @@ My [website chat widget](https://titov-ai.ru/cases/widget/?utm_source=github&utm
 
 ### Procurement and data
 
-My [tender screening prototype](https://titov-ai.ru/cases/monitoring-tenderov/?utm_source=github&utm_medium=referral&utm_campaign=profile) matches procurement notices against a supplier's catalog and ranks them for review. A separate tool [drafts DOCX forms](https://titov-ai.ru/cases/zapolnenie-tenderov/?utm_source=github&utm_medium=referral&utm_campaign=profile) for a specialist to check before submission.
+My [tender screening prototype](https://titov-ai.ru/cases/monitoring-tenderov/?utm_source=github&utm_medium=referral&utm_campaign=profile) matches procurement notices against a supplier's catalog and ranks them for review. A separate tool [drafts DOCX forms](https://titov-ai.ru/cases/zapolnenie-tenderov/?utm_source=github&utm_medium=referral&utm_campaign=profile) for a specialist to check before submission. For marketplace sellers, the [WB + Ozon procurement demo](https://vadtop.github.io/wb-ozon-procurement-demo/) ([repo](https://github.com/Vadtop/wb-ozon-procurement-demo)) calculates stock needs across 3 accounts, builds an order plan with XLSX export, and previews Telegram summaries.
 
 ## Two checks you can read
 

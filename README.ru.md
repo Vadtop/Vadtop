@@ -32,7 +32,7 @@
 
 ### Закупки и данные
 
-Мой [прототип для тендерного отдела](https://titov-ai.ru/cases/monitoring-tenderov/?utm_source=github&utm_medium=referral&utm_campaign=profile) отбирает закупки по номенклатуре поставщика и расставляет их по приоритету. Отдельный инструмент [готовит черновики форм DOCX](https://titov-ai.ru/cases/zapolnenie-tenderov/?utm_source=github&utm_medium=referral&utm_campaign=profile). Перед подачей их проверяет специалист.
+Мой [прототип для тендерного отдела](https://titov-ai.ru/cases/monitoring-tenderov/?utm_source=github&utm_medium=referral&utm_campaign=profile) отбирает закупки по номенклатуре поставщика и расставляет их по приоритету. Отдельный инструмент [готовит черновики форм DOCX](https://titov-ai.ru/cases/zapolnenie-tenderov/?utm_source=github&utm_medium=referral&utm_campaign=profile). Перед подачей их проверяет специалист. Для селлеров [демо закупок WB + Ozon](https://vadtop.github.io/wb-ozon-procurement-demo/) ([репо](https://github.com/Vadtop/wb-ozon-procurement-demo)) считает потребность по 3 кабинетам, собирает план заказа с выгрузкой в XLSX и показывает превью сводки для Telegram.
 
 ## Два примера из кода
 

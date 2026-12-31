@@ -1,48 +1,37 @@
 [![Vadim Titov · Business Automation & AI](https://raw.githubusercontent.com/Vadtop/Vadtop/main/profile.svg)](https://titov-ai.ru/?utm_source=github&utm_medium=referral&utm_campaign=profile)
 
-**English** · [Russian (RU)](./README.ru.md)
+**English** · [Русский](./README.ru.md)
 
 # Vadim Titov · Business Automation & AI Engineer
 
-I start by mapping the steps people do by hand and finding where someone needs to make a decision.
-I build with AI and check the result against a routine case and an exception. Staff make the final call on exceptions.
+I build Python backends, RAG services, CRM/ERP integrations, and human-in-the-loop AI workflows for operations teams.
+Every integration is verified on both happy paths and edge cases (duplicates, revisions, retries); staff keep the final call on exceptions.
 
-I have a degree in economics and over six years of experience in marketing and analytics.
-I've been building software and services since 2023.
+[Portfolio](https://titov-ai.ru/?utm_source=github&utm_medium=referral&utm_campaign=profile) · [Case studies](https://titov-ai.ru/cases/?utm_source=github&utm_medium=referral&utm_campaign=profile) · [Telegram](https://t.me/vadimka163)
 
-[Portfolio](https://titov-ai.ru/?utm_source=github&utm_medium=referral&utm_campaign=profile) · [Case studies](https://titov-ai.ru/cases/?utm_source=github&utm_medium=referral&utm_campaign=profile)
+## Open Demos & Code
 
-## Selected work
+| Project | Links | Focus & Checks | Stack |
+| --- | --- | --- | --- |
+| **WB + Ozon Procurement** | [Repo](https://github.com/Vadtop/wb-ozon-procurement-demo) · [Live Demo](https://vadtop.github.io/wb-ozon-procurement-demo/) | Multi-account stock planning (3 accounts, 14 SKU), XLSX export, Telegram digest preview · **18 tests** | Python, FastAPI, SQLite, openpyxl, Tabler UI |
+| **1C Bank Statement & DDS Reconciler** | [Repo](https://github.com/Vadtop/1c-bank-dds-reconcile-demo) · [Live Demo](https://vadtop.github.io/1c-bank-dds-reconcile-demo/) | Read-only OData v3 simulation, double-debit and split-payment detection, `Decimal` math · **896 tests** | Python, FastAPI, pytest, Decimal, XLSX |
+| **1C PDF Invoice Reconciler** | [Repo](https://github.com/Vadtop/1c-invoice-reconcile-demo) · [Live Demo](https://vadtop.github.io/1c-invoice-reconcile-demo/) | PDF parsing vs 1C orders, VAT check, duplicate vs revision detection, formula-free Excel · **172 tests** | Python, FastAPI, pdfplumber, pytest |
+| **ERP Procurement Planner** | [Repo](https://github.com/Vadtop/zakupki-plan) · [Live Demo](https://vadtop.github.io/zakupki-plan/) | Stock deficit and surplus calculation from ERP exports with priority filters | Python, pandas, HTML/JS |
 
-### Document search
+## Production Systems (Private / NDA)
 
-I built a [search service for SaaS support](https://titov-ai.ru/cases/rag-mikroservis-tehpodderzhki/?utm_source=github&utm_medium=referral&utm_campaign=profile). I fixed a bug that dropped the original question on short follow-ups and checked the same conversations again.
+- **SaaS support RAG microservice** — multi-tenant hybrid search + MMR + output guard; fixed context loss on short follow-ups; tested HyDE and zero-shot reranker under feature flags via Ragas and rolled both back when evals showed no gain. ([Case](https://titov-ai.ru/cases/rag-mikroservis-tehpodderzhki/?utm_source=github&utm_medium=referral&utm_campaign=profile))
+- **Regulatory document search system for a legal firm** — private retrieval service built under NDA.
+- **Bitrix24 launch automation** — `OnTaskUpdate` REST integration with cascading deadline recalculation for dependent tasks, stage transitions, and team workload dashboard. ([Case](https://titov-ai.ru/cases/bitrix24-zapusk-tovara/?utm_source=github&utm_medium=referral&utm_campaign=profile))
+- **Multi-agent request & messaging pipeline (24/7 VPS)** — 4 Docker containers with no exposed ports, LLM routing + self-critique, Telegram Business secretary with message batching, strict human-in-the-loop approval before sending. ([Case](https://titov-ai.ru/cases/multiagent-obrabotka-zayavok/?utm_source=github&utm_medium=referral&utm_campaign=profile))
+- **Website RAG chat widget & tender tools** — company-doc chat widget with consent logging ([Case](https://titov-ai.ru/cases/widget/?utm_source=github&utm_medium=referral&utm_campaign=profile)), 44-FZ/223-FZ tender screening and DOCX form autofill ([Case](https://titov-ai.ru/cases/monitoring-tenderov/?utm_source=github&utm_medium=referral&utm_campaign=profile)), and an idempotent loyalty points module.
 
-### AI agents
+## Stack
 
-My [assistant for incoming requests](https://titov-ai.ru/cases/multiagent-obrabotka-zayavok/?utm_source=github&utm_medium=referral&utm_campaign=profile) groups messages into conversations and drafts replies. I review the terms and decide what to send.
+- **Backend & Data:** Python, FastAPI, PostgreSQL, SQLite, Redis, SQLAlchemy, pandas, pytest, 1C OData v3, Bitrix24 / amoCRM APIs
+- **AI & RAG:** LangGraph, pgvector, Ragas, OpenRouter / OpenAI / Anthropic / YandexGPT APIs, structured outputs, evals
+- **Frontend & Ops:** TypeScript, React, Next.js, Astro, Docker, Nginx, Linux VPS, GitHub Actions
 
-### CRM and payments
+## Contact
 
-When a product launch moves, my [Bitrix24 integration](https://titov-ai.ru/cases/bitrix24-zapusk-tovara/?utm_source=github&utm_medium=referral&utm_campaign=profile) recalculates deadlines for dependent tasks. In a separate loyalty module, retrying a points refund leaves the balance unchanged.
-
-### Bots and web apps
-
-My [website chat widget](https://titov-ai.ru/cases/widget/?utm_source=github&utm_medium=referral&utm_campaign=profile) answers questions using company documents and records consent. The [Telegram storefront demo](https://titov-ai.ru/cases/telegram-mini-app-magazin/?utm_source=github&utm_medium=referral&utm_campaign=profile) shows the cart and order status.
-
-### Procurement and data
-
-My [tender screening prototype](https://titov-ai.ru/cases/monitoring-tenderov/?utm_source=github&utm_medium=referral&utm_campaign=profile) matches procurement notices against a supplier's catalog and ranks them for review. A separate tool [drafts DOCX forms](https://titov-ai.ru/cases/zapolnenie-tenderov/?utm_source=github&utm_medium=referral&utm_campaign=profile) for a specialist to check before submission. For marketplace sellers, the [WB + Ozon procurement demo](https://vadtop.github.io/wb-ozon-procurement-demo/) ([repo](https://github.com/Vadtop/wb-ozon-procurement-demo)) calculates stock needs across 3 accounts, builds an order plan with XLSX export, and previews Telegram summaries.
-
-## Two checks you can read
-
-- [Invoice revision](https://github.com/Vadtop/1c-invoice-reconcile-demo/blob/e68cc9253b37ea8d157b7cdd02e3a5b22f10683b/tests/test_duplicates_and_conflicts.py#L98-L113) · A line item's quantity changes while the invoice key and total stay the same. The demo flags the revision for manual review.
-- [Double debit in a bank statement](https://github.com/Vadtop/1c-bank-dds-reconcile-demo/blob/d1f83c90378130e490a8179ce84d5acf31fd9f8f/tests/test_reconciler_and_duplicates.py#L501-L528) · The cash flow demo matches the first payment to request ZR-00416 and flags a second debit of RUB 54,000 against that request.
-
-Both 1C demos use fictional data and simulate read-only access to 1C via OData v3.
-
-## Tools and contact
-
-Python, FastAPI, PostgreSQL, Redis, pytest · LangGraph, pgvector, Ragas · JavaScript, TypeScript, React, Next.js
-
-[Message me on Telegram](https://t.me/vadimka163) about a task you do by hand. A fictional example is enough.
+[Telegram @vadimka163](https://t.me/vadimka163) · [titov-ai.ru](https://titov-ai.ru/?utm_source=github&utm_medium=referral&utm_campaign=profile) — send a manual workflow or a fictional sample case.
